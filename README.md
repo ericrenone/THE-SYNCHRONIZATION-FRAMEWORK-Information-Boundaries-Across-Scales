@@ -1,5 +1,14 @@
 # THE SYNCHRONIZATION FRAMEWORK: Information Boundaries Across Scales
 
+---
+
+
+* https://github.com/ericrenone/Cosmic-Veil-Theorem-August-2026
+* https://github.com/ericrenone/OUTLIER-ECOSYSTEMS-EMERGENCE-ARCHITECTURE-AND-PERFORMANCE
+* https://github.com/ericrenone/THE-FERMI-RESOLUTION-A-Quantitative-Framework-for-Extraterrestrial-Signal-Detection-2026-2080
+
+---
+
 ## Core Thesis
 
 Three independent empirical frameworks—ecosystem formation dynamics, cosmic knowledge censorship, and civilization detectability—converge on a single principle: **all complex systems encounter fundamental information boundaries that constrain growth, visibility, and knowledge integration regardless of scale or substrate**.
